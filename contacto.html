@@ -6,22 +6,36 @@
     <title>Contacto</title>
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header></header>
-
-    <div class="nav-bg">
-      <nav class="navegacion-principal contenedor">
-        <a href="index.html">Inicio</a>
-        <a href="juegos.html">Unidades</a>
-        <a href="contacto.html">Contacto</a>
-        <!-- Simular el enlace -->
-      </nav>
-    </div>
+    <header class="site-header">
+      <div class="contenedor barra">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Archivo Gamer, ir al inicio"
+          >Archivo<b>Gamer</b></a
+        >
+        <div class="nav-bg">
+          <nav class="navegacion-principal" aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="juegos.html">Archivo</a>
+            <a href="contacto.html" aria-current="page">Contacto</a>
+          </nav>
+        </div>
+      </div>
+    </header>
 
     <main class="contenedor">
       <section class="cabecera-pagina">
         <div class="contenedor">
+          <p class="kicker">Escribenos</p>
           <h1 class="titulo">Contacto</h1>
           <p class="cabecera-sub">
             Recomienda un juego, reporta un error o cuéntanos qué te pareció el
@@ -33,69 +47,30 @@
       <div class="contenedor contacto-grid">
         <!--Contendeor general-->
         <section aria-labelledby="form-titulo">
-          <div id="exito" class="exito" role="status" tabindex="-1" hidden>
-            <!--cambiar este icono x es de la ia-->
-            <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true">
-              <circle
-                cx="12"
-                cy="12"
-                r="10"
-                fill="currentColor"
-                opacity=".18"
-              />
-              <path
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="m7.500 12.500 3 3 6-7"
-              />
-            </svg>
-            <h3>¡Mensaje enviado!</h3>
-            <p id="exito-texto"></p>
-            <!--insertamosel mensaje con la informacion que pusieron a traves de js-->
-            <button id="otro" class="boton" type="button">
-              Enviar otro mensaje
-            </button>
-          </div>
-
           <form id="form-contacto" class="formulario" novalidate>
             <fieldset>
               <legend>Cuéntanos</legend>
               <p id="resumen" class="resumen-error" role="alert" hidden></p>
               <div class="contenedor-campos">
                 <div class="campo">
-                  <label for="nombre"
-                    >Nombre <span class="req" aria-hidden="true">*</span></label
-                  >
+                  <label for="nombre">Nombre</label>
                   <input
                     class="input-text"
                     id="nombre"
                     name="nombre"
                     type="text"
                     placeholder="Escribe tu nombre"
-                    autocomplete="name"
-                    required
-                    aria-describedby="error-nombre"
                   />
-                  <p class="error" id="error-nombre"></p>
                 </div>
                 <div class="campo">
-                  <label for="correo"
-                    >Correo <span class="req" aria-hidden="true">*</span></label
-                  >
+                  <label for="correo">Correo</label>
                   <input
                     class="input-text"
                     id="correo"
                     name="correo"
                     type="email"
                     placeholder="nombre@correo.com"
-                    autocomplete="email"
-                    required
-                    aria-describedby="errror-correo"
                   />
-                  <p class="error" id="error-correo"></p>
                 </div>
                 <div class="campo">
                   <label for="telefono"
@@ -107,34 +82,19 @@
                     name="telefono"
                     type="tel"
                     placeholder="0999999999"
-                    autocomplete="tel"
-                    aria-describedby="error-telefono"
                   />
-                  <p class="error" id="error-telefono"></p>
                 </div>
                 <div class="campo">
-                  <label for="asunto"
-                    >Asunto <span class="req" aria-hidden="true">*</span></label
-                  >
-                  <select
-                    class="input-text"
-                    id="asunto"
-                    name="asunto"
-                    required
-                    aria-describedby="error-asunto"
-                  >
+                  <label for="asunto">Asunto</label>
+                  <select class="input-text" id="asunto" name="asunto">
                     <option value="">Selecciona una opción</option>
                     <option>Recomendar un juego</option>
                     <option>Reportar un error</option>
                     <option>Comentarios generales</option>
                   </select>
-                  <p class="error" id="error-asunto"></p>
                 </div>
                 <div class="campo campo-ancho">
-                  <label for="mensaje"
-                    >Mensaje
-                    <span class="req" aria-hidden="true">*</span></label
-                  >
+                  <label for="mensaje">Mensaje</label>
                   <textarea
                     class="input-text"
                     id="mensaje"
@@ -142,11 +102,8 @@
                     rows="5"
                     maxlength="500"
                     placeholder="Cuéntanos qué juego falta y por qué marcó época…"
-                    required
-                    aria-describedby="error-mensaje contador"
                   ></textarea>
                   <div class="campo-pie">
-                    <p class="error" id="error-mensaje"></p>
                     <p class="contador" id="contador" aria-live="off">
                       0 / 500
                     </p>
@@ -154,19 +111,12 @@
                 </div>
                 <div class="campo campo-ancho">
                   <label class="check">
-                    <input
-                      id="acepto"
-                      name="acepto"
-                      type="checkbox"
-                      required
-                      aria-describedby="error-acepto"
-                    />
+                    <input id="acepto" name="acepto" type="checkbox" />
                     <span
                       >Acepto que mi mensaje se guarde localmente en este
                       navegador.</span
                     >
                   </label>
-                  <p class="error" id="error-acepto"></p>
                 </div>
               </div>
 
@@ -272,9 +222,25 @@
       </div>
     </main>
     <footer class="footer">
-      <p>
+      <div class="contenedor footer-grid">
+        <div>
+          <p class="logo logo-footer">THE BEST <b>GAMES</b></p>
+          <p class="footer-texto">
+            Una página pensada para reunir la información de los mejores juegos
+            de cada año, desde 2020 hasta 2026, tomando como referencia a los
+            ganadores y nominados de The Game Awards.
+          </p>
+        </div>
+      </div>
+      <p class="derechos">
         Todos los derechos reservados &copy; Anthony Obando Pilco y Pedro
         Enrique Villon
+      </p>
+      <p class="derechos aviso">
+        Los nombres, logotipos, imágenes y tráilers de los videojuegos
+        pertenecen a sus respectivos desarrolladores y editores (Rockstar Games,
+        Nintendo, Sony, Capcom, etc.). Sitio con fines educativos y sin fines de
+        lucro.
       </p>
     </footer>
     <script src="js/contacto.js"></script>

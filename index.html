@@ -6,38 +6,50 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header></header>
-
-    <div class="nav-bg">
-      <nav class="navegacion-principal contenedor">
-        <a href="index.html">Inicio</a>
-        <a href="juegos.html">Unidades</a>
-        <a href="contacto.html">Contacto</a>
-        <!-- Simular el enlace -->
-      </nav>
-    </div>
-
-    <section class="hero" aria-labelledby="titulo-hero">
-      <div class="contenido-hero contenedor">
-        <span class="insignia">The Game Awards · 2020 – 2026</span>
-        <h1 id="titulo-hero" class="titulo">
-          Los títulos que marcaron <span class="resaltado">el 2020–2026</span>
-        </h1>
-        <p class="hero-lema">
-          Elige un año, descubre sus juegos más destacados y consulta su
-          categoría, estudio, plataformas, descripción y tráiler, todo en un
-          solo lugar.
-        </p>
-        <div class="acciones-hero">
-          <a class="boton" href="juegos.html">Explorar el archivo</a>
-          <a class="boton boton-sec" href="#coronados">Ver campeones</a>
+    <header class="site-header">
+      <div class="contenedor barra">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Archivo Gamer, ir al inicio"
+          >Archivo<b>Gamer</b></a
+        >
+        <div class="nav-bg">
+          <nav class="navegacion-principal" aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="juegos.html">Archivo</a>
+            <a href="contacto.html" aria-current="page">Contacto</a>
+          </nav>
         </div>
       </div>
-    </section>
+    </header>
 
     <main class="contenedor">
+      <section class="hero" aria-labelledby="titulo-hero">
+        <div class="contenido-hero contenedor">
+          <span class="insignia">The Game Awards · 2020 – 2026</span>
+          <h1 id="titulo-hero" class="titulo">
+            Los títulos que marcaron <span class="resaltado">el 2020–2026</span>
+          </h1>
+          <p class="hero-lema">
+            Elige un año, descubre sus juegos más destacados y consulta su
+            categoría, estudio, plataformas, descripción y tráiler, todo en un
+            solo lugar.
+          </p>
+          <div class="acciones-hero">
+            <a class="boton" href="juegos.html">Explorar el archivo</a>
+            <a class="boton boton-sec" href="#coronados">Ver campeones</a>
+          </div>
+        </div>
+      </section>
       <section class="camepones" aria-labelledby="t-campeones">
         <h2 id="t-campeones" class="seccion-titulo">
           Ganadores al Mejor Juego del Año
@@ -67,24 +79,330 @@
         </div>
       </section>
 
-      <h2 class="seccion-titulo">El proyecto en números</h2>
-      <div class="lenguajes">
-        <section class="lenguaje">
-          <div class="iconos" data-contador="8">0</div>
-          <h3>Años analizados</h3>
-          <p>De 2019 a 2026, un año por pestaña con su propia selección.</p>
-        </section>
-        <section class="lenguaje">
-          <div class="iconos" data-contador="40">0</div>
-          <h3>Juegos reseñados</h3>
-          <p>Cinco por año, con ficha técnica, descripción y galería.</p>
-        </section>
-        <section class="lenguaje">
-          <div class="iconos" data-contador="7">0</div>
-          <h3>Ganadores de GOTY</h3>
-          <p>El de 2026 se conocerá el 10 de diciembre en The Game Awards.</p>
-        </section>
-      </div>
+      <section class="seccion seccion-alt" aria-labelledby="t-numeros">
+        <div class="contenedor">
+          <p class="kicker">En cifras</p>
+          <h2 id="t-numeros" class="seccion-titulo">El proyecto en números</h2>
+          <div class="lenguajes">
+            <section class="lenguaje">
+              <div class="iconos" data-contador="7">0</div>
+              <h3>Años analizados</h3>
+              <p>De 2020 a 2026, un año por pestaña con su propia selección.</p>
+            </section>
+            <section class="lenguaje">
+              <div class="iconos" data-contador="37">0</div>
+              <h3>Juegos reseñados</h3>
+              <p>Con ficha técnica, descripción, premios y tráiler.</p>
+            </section>
+            <section class="lenguaje">
+              <div class="iconos" data-contador="6">0</div>
+              <h3>Ganadores de GOTY</h3>
+              <p>El de 2026 aún no tiene veredicto.</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion contenedor" aria-labelledby="t-anios">
+        <p class="kicker">Línea de tiempo</p>
+        <h2 id="t-anios" class="seccion-titulo">Año por año</h2>
+        <p class="seccion-sub">
+          Elige un año y ve directo a sus juegos en el archivo.
+        </p>
+        <div class="anios">
+          <article class="anio-card">
+            <a
+              href="juegos.html#2020"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/TheLastofUs/TheLastOfUsPartII2.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2020</h3>
+              <p class="anio-rotulo">Juego del Año</p>
+              <p class="anio-nombre">The Last of Us Part II</p>
+              <p class="anio-cuenta">
+                5 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+          <article class="anio-card">
+            <a
+              href="juegos.html#2021"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/ItTkaeTwo/ItTakeTwo2.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2021</h3>
+              <p class="anio-rotulo">Juego del Año</p>
+              <p class="anio-nombre">It Takes Two</p>
+              <p class="anio-cuenta">
+                5 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+          <article class="anio-card">
+            <a
+              href="juegos.html#2022"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/EldenRing/EldenRing2.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2022</h3>
+              <p class="anio-rotulo">Juego del Año</p>
+              <p class="anio-nombre">Elden Ring</p>
+              <p class="anio-cuenta">
+                4 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+          <article class="anio-card">
+            <a
+              href="juegos.html#2023"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/BaldursGate3/BaldursGate32.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2023</h3>
+              <p class="anio-rotulo">Juego del Año</p>
+              <p class="anio-nombre">Baldur&#x27;s Gate 3</p>
+              <p class="anio-cuenta">
+                5 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+          <article class="anio-card">
+            <a
+              href="juegos.html#2024"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/AstroBot/AstroBot2.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2024</h3>
+              <p class="anio-rotulo">Juego del Año</p>
+              <p class="anio-nombre">Astro Bot</p>
+              <p class="anio-cuenta">
+                5 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+          <article class="anio-card">
+            <a
+              href="juegos.html#2025"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/ClairObscur/ClairObscur2.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2025</h3>
+              <p class="anio-rotulo">Juego del Año</p>
+              <p class="anio-nombre">Clair Obscur: Expedition 33</p>
+              <p class="anio-cuenta">
+                6 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+          <article class="anio-card">
+            <a
+              href="juegos.html#2026"
+              style="
+                background-image:
+                  linear-gradient(
+                    0deg,
+                    rgb(0 0 0 / 88%) 8%,
+                    rgb(0 0 0 / 35%) 60%,
+                    rgb(0 0 0 / 15%)
+                  ),
+                  url(&quot;images/juegos/GTAVI/GTAVI2.jpg&quot;);
+              "
+            >
+              <h3 class="anio-num">2026</h3>
+              <p class="anio-rotulo">Sin veredicto aún</p>
+              <p class="anio-nombre">Líder: GTA VI (Metascore 99)</p>
+              <p class="anio-cuenta">
+                7 títulos <span aria-hidden="true">→</span>
+              </p>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccion seccion-alt" aria-labelledby="t-criterios">
+        <div class="contenedor">
+          <p class="kicker">Criterios</p>
+          <h2 id="t-criterios" class="seccion-titulo">Cómo elegimos</h2>
+          <div class="criterios">
+            <article class="criterio">
+              <span class="criterio-icono" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"
+                  /></svg
+              ></span>
+              <h3>Impacto en la industria</h3>
+              <p>
+                Juegos que se ganaron el cariño del público y cumplieron con los
+                más altos estándares del mundo gamer. Títulos que conquistaron a
+                jugadores y críticos por igual.
+              </p>
+            </article>
+            <article class="criterio">
+              <span class="criterio-icono" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path
+                    d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"
+                  />
+                  <path
+                    d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"
+                  />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></svg
+              ></span>
+              <h3>Reconocimientos</h3>
+              <p>
+                Premios como The Game Awards y la nota de la crítica ayudan a
+                medir la calidad, pero no son el único criterio: el voto más
+                importante lo tiene la industria.
+              </p>
+            </article>
+            <article class="criterio">
+              <span class="criterio-icono" aria-hidden="true"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+                  <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></svg
+              ></span>
+              <h3>Influencia</h3>
+              <p>
+                Los grandes juegos marcan el camino y los demás los siguen. Una
+                mecánica nueva, una historia distinta o un modelo de negocio que
+                todos terminan copiando: eso es influencia.
+              </p>
+            </article>
+          </div>
+          <aside class="cta">
+            <div>
+              <h2>¿Falta tu favorito?</h2>
+              <p>
+                Déjanos saber qué opinas y deja una recomendación sobre tu
+                juego.
+              </p>
+            </div>
+            <a class="boton" href="contacto.html">Recomendar un juego</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="seccion contenedor sobre-mi" aria-labelledby="t-proyecto">
+        <img
+          class="foto-imagen"
+          src="images/fondos/gaming.jpg"
+          alt="Logo neón gaming del proyecto"
+          width="200"
+          height="200"
+        />
+        <div class="presentacion">
+          <h2 id="t-proyecto">Sobre la página</h2>
+          <p>
+            Somos un dúo, Obando Pilco y Villón Cabrera, de la ciudad de
+            Guayaquil, Ecuador. Este sitio es nuestro proyecto del primer
+            parcial de Desarrollo de Aplicaciones Web: reúne los juegos que
+            marcaron el periodo 2020 – 2026 tomando como referencia a los
+            ganadores y nominados de
+            <a href="https://thegameawards.com" target="_blank" rel="noopener"
+              >The Game Awards</a
+            >, con interactividad hecha en HTML, CSS y JavaScript.
+          </p>
+        </div>
+      </section>
+
+      <section class="seccion contenedor sobre-mi" aria-labelledby="t-proyecto">
+        <img
+          class="foto-imagen"
+          src="images/fondos/gaming.jpg"
+          alt="Logo neón gaming del proyecto"
+          width="200"
+          height="200"
+        />
+        <div class="presentacion">
+          <h2 id="t-proyecto">Sobre la página</h2>
+          <p>
+            Somos un dúo, Obando Pilco y Villón Cabrera, de la ciudad de
+            Guayaquil, Ecuador. Este sitio es nuestro proyecto del primer
+            parcial de Desarrollo de Aplicaciones Web: reúne los juegos que
+            marcaron el periodo 2020 – 2026 tomando como referencia a los
+            ganadores y nominados de
+            <a href="https://thegameawards.com" target="_blank" rel="noopener"
+              >The Game Awards</a
+            >, con interactividad hecha en HTML, CSS y JavaScript.
+          </p>
+        </div>
+      </section>
     </main>
     <footer>
       <p>

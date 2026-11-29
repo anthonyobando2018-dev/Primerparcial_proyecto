@@ -6,18 +6,31 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header></header>
-
-    <div class="nav-bg">
-      <nav class="navegacion-principal contenedor">
-        <a href="index.html">Inicio</a>
-        <a href="juegos.html">Unidades</a>
-        <a href="contacto.html">Contacto</a>
-        <!-- Simular el enlace -->
-      </nav>
-    </div>
+    <header class="site-header">
+      <div class="contenedor barra">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Archivo Gamer, ir al inicio"
+          >Archivo<b>Gamer</b></a
+        >
+        <div class="nav-bg">
+          <nav class="navegacion-principal" aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="juegos.html">Archivo</a>
+            <a href="contacto.html" aria-current="page">Contacto</a>
+          </nav>
+        </div>
+      </div>
+    </header>
 
     <main class="contenedor">
       <section class="cabecera-pagina">
@@ -25,353 +38,1869 @@
           <p class="kicker">Catálogo</p>
           <h1 class="titulo">El Archivo</h1>
           <p class="cabecera-sub">
-            36 títulos, siete años. Filtra por año o género, busca por nombre y
-            marca tus favoritos (se guardan en tu navegador). Datos actualizados
-            a noviembre de 2026.
+            Explora un catálogo de 36 títulos distribuidos en siete años. Filtra
+            el contenido por año o género, realiza búsquedas por nombre y guarda
+            tus títulos favoritos directamente en tu navegador. Información
+            actualizada hasta noviembre de 2026.
           </p>
         </div>
       </section>
 
       <section>
-        <div class="filtro-juegos">
-          <input
-            type="radio"
-            name="anio"
-            id="a-2020"
-            value="2020"
-            class="f-radio"
-            checked
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-2021"
-            value="2021"
-            class="f-radio"
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-2022"
-            value="2022"
-            class="f-radio"
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-2023"
-            value="2023"
-            class="f-radio"
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-2024"
-            value="2024"
-            class="f-radio"
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-2025"
-            value="2025"
-            class="f-radio"
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-2026"
-            value="2026"
-            class="f-radio"
-          />
-          <input
-            type="radio"
-            name="anio"
-            id="a-todos"
-            value="todos"
-            class="f-radio"
-          />
-          <input type="radio" name="cat" id="c-todas" class="f-radio" checked />
-          <input
-            type="radio"
-            name="cat"
-            id="c-accion-y-aventura"
-            class="f-radio"
-          />
-          <div class="barra-filtros">
-            <p class="etiqueta-filtro" id="lbl-anio">Año</p>
-            <div class="tabs" role="group" aria-labelledby="lbl-anio">
-              <label class="tab" for="a-2020">2020</label>
-              <label class="tab" for="a-2021">2021</label>
-              <label class="tab" for="a-2022">2022</label>
-              <label class="tab" for="a-2023">2023</label>
-              <label class="tab" for="a-2024">2024</label>
-              <label class="tab" for="a-2025">2025</label>
-              <label class="tab" for="a-2026">2026</label>
-              <label class="tab" for="a-todos">Todos</label>
-            </div>
-            <!--Filtro por categoria-->
-            <div class="campo-filtro">
-              <label for="categoria">Categoría</label>
-              <select id="categoria" class="input-text">
-                <option value="todas">Todas las categorias</option>
-              </select>
-            </div>
-            <!-- BÚSQUEDA: queda reservada para cuando agregues JavaScript (filtrar mientras se escribe).
-                 Cuando la actives, quita el atributo disabled. -->
-            <div class="campo-filtro campo-buscar">
-              <label for="buscar">Buscar</label>
-              <input
-                id="buscar"
-                class="input-text"
-                type="search"
-                placeholder="Disponible cuando se agregue JavaScript o sino no lo ponemos"
-                disabled
-              />
+        <section class="contenedor">
+          <div class="filtro-juegos">
+            <input
+              type="radio"
+              name="anio"
+              id="a-2020"
+              value="2020"
+              class="f-radio"
+              checked
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-2021"
+              value="2021"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-2022"
+              value="2022"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-2023"
+              value="2023"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-2024"
+              value="2024"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-2025"
+              value="2025"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-2026"
+              value="2026"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="anio"
+              id="a-todos"
+              value="todos"
+              class="f-radio"
+            />
+            <input
+              type="radio"
+              name="cat"
+              id="c-todas"
+              class="f-radio"
+              checked
+            />
+            <input
+              type="radio"
+              name="cat"
+              id="c-accion-y-aventura"
+              class="f-radio"
+            />
+            <div class="barra-filtros">
+              <p class="etiqueta-filtro" id="lbl-anio">Año</p>
+              <div class="tabs" role="group" aria-labelledby="lbl-anio">
+                <label class="tab" for="a-2020">2020</label>
+                <label class="tab" for="a-2021">2021</label>
+                <label class="tab" for="a-2022">2022</label>
+                <label class="tab" for="a-2023">2023</label>
+                <label class="tab" for="a-2024">2024</label>
+                <label class="tab" for="a-2025">2025</label>
+                <label class="tab" for="a-2026">2026</label>
+                <label class="tab" for="a-todos">Todos</label>
+              </div>
+              <!--Filtro por categoria-->
+              <div class="campo-filtro">
+                <label for="categoria">Categoría</label>
+                <select id="categoria" class="input-text">
+                  <option value="todas">Todas las categorias</option>
+                </select>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div class="grid-juegos">
-          <!--2020-->
-          <article
-            class="juego"
-            tabindex="0"
-            data-anio="2020"
-            data-cat="accion-y-aventura"
-            data-titulo="The Last of Us Part II"
-            data-estudio="Naughty Dog"
-            data-descripcion="Una secuela valiente que dividió a la comunidad. Ellie emprende un viaje marcado por la venganza y las consecuencias de sus decisiones."
-            data-fecha="19 de junio de 2020"
-            data-plataformas="PS4"
-            data-premios="Juego del Año en The Game Awards 2020"
-            data-imagen="images/juegos/TheLastofUs/TheLastOfUsPartII2.jpg"
-            data-trailer="https://www.youtube.com/embed/vhII1qlcZ4E"
-            data-web="https://www.naughtydog.com/blog/the_last_of_us_part_ii"
-            data-goty="https://thegameawards.com/rewind/year-2020#winners"
-          >
-            <a
-              class="juego-media"
-              href="#"
-              aria-label="Ver detalles de The Last of Us Part II"
+          <div class="grid-juegos">
+            <!--Juegos desde el 2020 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{THE LAST OF US TWO}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2020"
+              data-cat="accion-y-aventura"
+              data-titulo="The Last of Us Part II"
+              data-estudio="Naughty Dog"
+              data-descripcion="Una secuela valiente que dividió a la comunidad. Ellie emprende un viaje marcado por la venganza y las consecuencias de sus decisiones."
+              data-fecha="19 de junio de 2020"
+              data-plataformas="PS4"
+              data-premios="Juego del Año en The Game Awards 2020"
+              data-imagen="images/juegos/2020/TheLastofUs/TheLastOfUsPartII2.jpg"
+              data-trailer="https://www.youtube.com/embed/vhII1qlcZ4E"
+              data-web="https://www.naughtydog.com/blog/the_last_of_us_part_ii"
+              data-goty="https://thegameawards.com/rewind/year-2020#winners"
+              data-meta="93"
             >
-              <span class="medalla">GOTY</span>
-              <img
-                class="poster-juego"
-                src="images/juegos/TheLastofUs/TheLastOfUsPartII1.png"
-                alt="Portada de The Last of Us Part II"
-                width="600"
-                height="900"
-                loading="lazy"
-              />
-            </a>
-            <div class="juego-cuerpo">
-              <div class="chips">
-                <span class="chip">Acción y aventura</span
-                ><span class="chip anio">2020</span>
-              </div>
-              <h3>The Last of Us Part II</h3>
-              <p class="juego-estudio">Naughty Dog</p>
-              <p class="desc">
-                Una secuela valiente que dividió a la comunidad.
-              </p>
-              <div class="juego-acciones">
-                <a class="boton chico" href="#">Ver detalles</a>
-              </div>
-            </div>
-          </article>
-          <article
-            class="juego"
-            data-anio="2020"
-            data-cat="roguelike"
-            data-titulo="Hades"
-            data-estudio="Supergiant Games"
-            data-fecha="17 de septiembre"
-            data-descripcion="Zagreus intenta escapar del Inframundo en un roguelike veloz, con arte espectacular y una historia que avanza con cada intento fallido."
-            data-plataformas="Pc, PS4, PS5, Xbox, Nintendo Switch "
-            data-imagen="images/juegos/Hades/Hades2.png"
-            data-trailer="https://www.youtube.com/embed/91t0ha9x0AE"
-            data-web="https://www.supergiantgames.com/games/hades/"
-            data-steam="https://store.steampowered.com/app/1145360/Hades/"
-          >
-            <a class="juego-media" href="#" aria-label="Ver detalles de Hades">
-              <img
-                class="poster-juego"
-                src="images/juegos/Hades/Hades1.jpg"
-                alt="Portada de The Last of Us Part II"
-                width="600"
-                height="900"
-                loading="lazy"
-              />
-            </a>
-            <div class="juego-cuerpo">
-              <div class="chips">
-                <span class="chip">Roguelike</span
-                ><span class="chip anio">2020</span>
-              </div>
-              <h3>Hades</h3>
-              <p class="juego-estudio">Supergiant Games</p>
-              <p class="desc">Morir nunca había sido tan divertido.</p>
-              <div class="juego-acciones">
-                <a class="boton chico" href="#d">Ver detalles</a>
-              </div>
-            </div>
-          </article>
-
-          <!--2021-->
-          <article
-            class="juego"
-            data-anio="2021"
-            data-cat="Plataformas"
-            data-titulo="It Takes Two"
-            data-descripcion="Aventura exclusivamente cooperativa para dos jugadores, con mecánicas distintas en cada capítulo y una historia sobre una pareja convertida en muñecos."
-            data-estudio="Hazelight Studios"
-            data-fecha="26 de marzo del 2021"
-            data-plataformas="Pc, PS4, PS5, Xbox, Nintendo Switch "
-            data-imagen="images/juegos/ItTkaeTwo/ItTakeTwo2.jpg"
-            data-trailer="https://www.youtube.com/embed/ohClxMmNLQQ"
-            data-goty="https://thegameawards.com/rewind/year-2021#winners"
-            data-web="https://www.ea.com/es/games/it-takes-two/it-takes-two"
-            data-steam="https://store.steampowered.com/app/1426210/It_Takes_Two/"
-          >
-            <a
-              class="juego-media"
-              href="#"
-              aria-label="Ver detalles de It Take Two"
-            >
-              <span class="medalla">GOTY</span>
-              <img
-                class="poster-juego"
-                src="images/juegos/ItTkaeTwo/ItTakeTwo1.jpg"
-                alt="Portada de The Last of Us Part II"
-                width="600"
-                height="900"
-                loading="lazy"
-              />
-            </a>
-            <div class="juego-cuerpo">
-              <div class="chips">
-                <span class="chip">Plataformas</span
-                ><span class="chip anio">2021</span>
-              </div>
-              <h3>It Take Two</h3>
-              <p class="juego-estudio">Hazelight Studios</p>
-              <p class="desc">
-                Un juego que solo existe si juegas acompañado..
-              </p>
-              <div class="juego-acciones">
-                <a class="boton chico" href="#">Ver detalles</a>
-              </div>
-            </div>
-          </article>
-          <!--2022-->
-          <!--2023-->
-          <!--2024-->
-          <!--2025-->
-          <!--2026-->
-        </div>
-        <!--Ventana de informacion del juego-->
-        <div class="modal-juego" id="modalJuego" hidden>
-          <div
-            class="modal-contenido"
-            role="dialog"
-            aria-labelledby="modalTitulo"
-          >
-            <button
-              class="modal-cerrar"
-              id="cerrarModal"
-              type="button"
-              aria-label="Cerrar ventana"
-            >
-              &times;
-            </button>
-            <div class="modal-portada">
-              <!--ijmagen de portada-->
-              <img id="modalImagen" src="" alt="" />
-            </div>
-            <div class="modal-informacion">
-              <div class="modal-principal">
-                <div class="modal-chips">
-                  <span id="modalCategoria"></span>
-                  <span id="modalAnio"></span>
-                  <span id="modalFecha"></span>
-                </div>
-                <h2 id="modalTitulo"></h2>
-                <p id="modalDescripcion"></p>
-                <div class="modal-botones">
-                  <a
-                    id="modalWeb"
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Página oficial
-                  </a>
-
-                  <a
-                    id="modalSteam"
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Ver en Steam
-                  </a>
-                  <a
-                    id="modalGoty"
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    The Game Awards
-                  </a>
-                </div>
-              </div>
-              <div class="modal-datos">
-                <div>
-                  <span>Categoria</span>
-                  <p id="modalCategoriaDato"></p>
-                </div>
-                <div>
-                  <span>Año de lanzamiento</span>
-                  <p id="modalAnioDato"></p>
-                </div>
-                <div>
-                  <span>Desarrolladora</span>
-                  <p id="modalEstudio"></p>
-                </div>
-                <div>
-                  <span>Plataformas</span>
-                  <p id="modalPlataformas"></p>
-                </div>
-                <div>
-                  <span>Premios</span>
-                  <p id="modalPremios"></p>
-                </div>
-              </div>
-            </div>
-            <div class="modal-trailer">
-              <!--Seccion de Trasiler-->
-              <h3>tráiler</h3>
-              <div class="trailer-contenido" id="trailerContenido">
-                <p id="trailerMensaje">Aqui aparecera el trailer del juego.</p>
-                <iframe
-                  id="modalTrailer"
-                  src=""
-                  title="Trailer del viedoJuego"
-                  allowfullscreen
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de The Last of Us Part II"
+              >
+                <span class="medalla">GOTY</span>
+                <img
+                  class="poster-juego"
+                  src="images/juegos/2020/TheLastofUs/TheLastOfUsPartII1.png"
+                  alt="Portada de The Last of Us Part II"
+                  width="600"
+                  height="900"
                   loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2020</span>
+                </div>
+                <h3>The Last of Us Part II</h3>
+                <p class="juego-estudio">Naughty Dog</p>
+                <p class="desc">
+                  Una secuela valiente que dividió a la comunidad.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--{HADES}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2020"
+              data-cat="roguelike"
+              data-titulo="Hades"
+              data-estudio="Supergiant Games"
+              data-descripcion="Zagreus intenta escapar del Inframundo en un roguelike veloz, con arte espectacular y una historia que avanza con cada intento fallido."
+              data-fecha="17 de septiembre de 2020"
+              data-plataformas="PC, Switch, PlayStation, Xbox"
+              data-premios="Mejor juego indie y mejor acción en The Game Awards 2020"
+              data-imagen="images/juegos/2020/Hades/hades2.png"
+              data-trailer="https://www.youtube.com/embed/91t0ha9x0AE"
+              data-web="https://www.supergiantgames.com/games/hades/"
+              data-steam="https://store.steampowered.com/app/1145360/Hades/"
+              data-meta="93"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Hades"
+              >
+                <img
+                  class="poster-juego"
+                  src="images/juegos/2020/Hades/Hades1.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Roguelike</span
+                  ><span class="chip anio">2020</span>
+                </div>
+                <h3>Hades</h3>
+                <p class="juego-estudio">Supergiant Games</p>
+                <p class="desc">Morir nunca había sido tan divertido.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--{Half-Life}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2020"
+              data-cat="shooter"
+              data-titulo="Half-Life: Alyx"
+              data-estudio="Valve"
+              data-descripcion="Valve volvió a la saga Half-Life después de más de una década con un título pensado desde cero para VR. 
+                Manipular objetos, recargar armas y resolver puzles con las manos se volvió el estándar a superar."
+              data-fecha="23 de marzo de 2020"
+              data-plataformas="PC (realidad virtual)"
+              data-premios="Referente de la realidad virtual"
+              data-imagen="images/juegos/2020/Half-Life/Half-Life_Alyx_2.jpg"
+              data-trailer=""
+              data-meta="93"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Half-Life: Alyx"
+              >
+                <img
+                  class="poster-juego"
+                  src="images/juegos/2020/Half-Life/Half-Life_Alyx_1.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Shooter</span
+                  ><span class="chip anio">2020</span>
+                </div>
+                <h3>Half-Life: Alyx</h3>
+                <p class="juego-estudio">Valve</p>
+                <p class="desc">El juego VR que por fin justificó el casco.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--{New Horizons}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2020"
+              data-cat="simulacion"
+              data-titulo="Animal Crossing: New Horizons"
+              data-estudio="Nintendo EPD"
+              data-descripcion="Salió en marzo de 2020 y se volvió el refugio social de millones de personas durante la pandemia: 
+               visitas entre islas, bodas virtuales y hasta mítines. Un recordatorio de que jugar también es estar con otros."
+              data-fecha="20 de marzo de 2020"
+              data-plataformas="Switch"
+              data-premios="Fenómeno cultural del confinamiento de 2020"
+              data-imagen="images/juegos/2020/Animal-Crossing/Animal Crossing2.jpg"
+              data-trailer=""
+              data-meta="90"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Animal Crossing: New Horizons"
+                ><img
+                  class="poster-juego"
+                  src="images/juegos/2020/Animal-Crossing/Animal Crossing1.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Simulación</span
+                  ><span class="chip anio">2020</span>
+                </div>
+                <h3>Animal Crossing: New Horizons</h3>
+                <p class="juego-estudio">Nintendo EPD</p>
+                <p class="desc">
+                  Una isla tranquila justo cuando el mundo más la necesitaba.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Cyberpunk 2077}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2020"
+              data-cat="rpg"
+              data-titulo="Cyberpunk 2077"
+              data-estudio="CD Projekt RED"
+              data-descripcion="Su estreno en diciembre de 2020 fue desastroso, sobre todo en consolas de generación anterior. 
+                Años de parches y la expansión Phantom Liberty (2023) lo transformaron en un RPG muy querido, y enseñó a toda la industria lo que cuesta lanzar a medias."
+              data-fecha="10 de diciembre de 2020"
+              data-plataformas="PC, PlayStation, Xbox"
+              data-premios="Del peor lanzamiento a la redención (versión 2.0 y Phantom Liberty)"
+              data-imagen="images/juegos/2020/Cyberpunk2077/Cyberpunk20772.jpg"
+              data-trailer=""
+              data-meta="86"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Cyberpunk 2077"
+                ><img
+                  class="poster-juego"
+                  src="images/juegos/2020/Cyberpunk2077/Cyberpunk20771.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">RPG</span
+                  ><span class="chip anio">2020</span>
+                </div>
+                <h3>Cyberpunk 2077</h3>
+                <p class="juego-estudio">CD Projekt RED</p>
+                <p class="desc">
+                  El caso de estudio más famoso sobre promesas, errores y
+                  segundas oportunidades.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--Juegos desde el 2021 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{It Takes Two}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2021"
+              data-cat="plataformas"
+              data-titulo="It Takes Two"
+              data-estudio="Hazelight Studios"
+              data-descripcion="Aventura exclusivamente cooperativa para dos jugadores, con mecánicas 
+                distintas en cada capítulo y una historia sobre una pareja convertida en muñecos."
+              data-fecha="26 de marzo de 2021"
+              data-plataformas="PC, PlayStation, Xbox, Switch"
+              data-premios="Juego del Año en The Game Awards 2021"
+              data-imagen="images/juegos/2021/ItTkaeTwo/ItTakeTwo2.jpg"
+              data-trailer="https://www.youtube.com/embed/ohClxMmNLQQ"
+              data-web="https://www.ea.com/es/games/it-takes-two/it-takes-two"
+              data-steam="https://store.steampowered.com/app/1426210/It_Takes_Two/"
+              data-goty="https://thegameawards.com/rewind/year-2021#winners"
+              data-meta="88"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de It Takes Two"
+              >
+                <span class="medalla">GOTY</span>
+                <img
+                  class="poster-juego"
+                  src="images/juegos/2021/ItTkaeTwo/ItTakeTwo1.jpg"
+                  alt="Portada de It Takes Two"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Plataformas</span
+                  ><span class="chip anio">2021</span>
+                </div>
+                <h3>It Takes Two</h3>
+                <p class="juego-estudio">Hazelight Studios</p>
+                <p class="desc">
+                  Un juego que solo existe si juegas acompañado.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Forza Horizon 5}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2021"
+              data-cat="carreras"
+              data-titulo="Forza Horizon 5"
+              data-estudio="Playground Games"
+              data-descripcion="Ambientado en México, ofreció un mapa enorme, una variedad de biomas muy llamativa y una oferta 
+                de autos casi infinita. Su éxito preparó el camino para Forza Horizon 6, ambientado en Japón."
+              data-fecha="9 de noviembre de 2021"
+              data-plataformas="Xbox, PC (PS5 desde 2025)"
+              data-premios="Uno de los mejores juegos de carreras de mundo abierto"
+              data-imagen="images/juegos/2021/Forza-Horizon/ForzaHorizon5-2.jpg"
+              data-trailer=""
+              data-meta="92"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Forza Horizon 5"
+                ><img
+                  class="poster-juego"
+                  src="images/juegos/2021/Forza-Horizon/ForzaHorizon5-1.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Carreras</span
+                  ><span class="chip anio">2021</span>
+                </div>
+                <h3>Forza Horizon 5</h3>
+                <p class="juego-estudio">Playground Games</p>
+                <p class="desc">
+                  Un festival de coches en un México lleno de color.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--{Metroid Dread}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2021"
+              data-cat="accion-y-aventura"
+              data-titulo="Metroid Dread"
+              data-estudio="MercurySteam · Nintendo"
+              data-descripcion="Cerró la saga principal en 2D con una Samus ágil perseguida por robots E.M.M.I. que no se 
+                pueden derrotar fácilmente. Es una clase magistral de diseño de mapa, ritmo y jefes finales."
+              data-fecha="8 de octubre de 2021"
+              data-plataformas="Switch"
+              data-premios="El regreso de Samus en 2D tras 19 años"
+              data-imagen="images/juegos/2021/Metroid-Dread/MetroidDread2.jpeg"
+              data-trailer=""
+              data-meta="88"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Metroid Dread"
+                ><img
+                  class="poster-juego"
+                  src="images/juegos/2021/Metroid-Dread/MetroidDread1.png"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2021</span>
+                </div>
+                <h3>Metroid Dread</h3>
+                <p class="juego-estudio">MercurySteam · Nintendo</p>
+                <p class="desc">
+                  Persecución, tensión y movimientos fluidos como pocas veces.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Returnal}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2021"
+              data-cat="roguelike"
+              data-titulo="Returnal"
+              data-estudio="Housemarque"
+              data-descripcion="Combinó el &#x27;bullet hell&#x27; arcade con un roguelike de ciencia ficción psicológica. 
+                Fue de los primeros grandes exclusivos de PS5 y la base del estilo que su estudio retomaría en Saros (2026)."
+              data-fecha="30 de abril de 2021"
+              data-plataformas="PS5 (PC desde 2023)"
+              data-premios="Vitrina técnica del DualSense en PS5"
+              data-imagen="images/juegos/2021/Returnal/Returnal2.png"
+              data-trailer=""
+              data-meta="86"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Returnal"
+              >
+                <img
+                  class="poster-juego"
+                  src="images/juegos/2021/Returnal/Returnal1.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Roguelike</span
+                  ><span class="chip anio">2021</span>
+                </div>
+                <h3>Returnal</h3>
+                <p class="juego-estudio">Housemarque</p>
+                <p class="desc">
+                  Disparos frenéticos, ciclos infinitos y un misterio
+                  inquietante.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Resident Evil Village}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2021"
+              data-cat="terror"
+              data-titulo="Resident Evil Village"
+              data-estudio="Capcom"
+              data-descripcion="Mezcló terror, acción y escenarios muy variados en un viaje de ritmo de montaña rusa. 
+                Consolidó la nueva etapa de la saga en primera persona y fue una de las razones de la gran racha de Capcom."
+              data-fecha="7 de mayo de 2021"
+              data-plataformas="PC, PlayStation, Xbox"
+              data-premios="Éxito de crítica y ventas para Capcom"
+              data-imagen="images/juegos/2021/Resident-Evil-Village/ResidentEvilVillage2.jpg"
+              data-trailer=""
+              data-meta="84"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Resident Evil Village"
+              >
+                <img
+                  class="poster-juego"
+                  src="images/juegos/2021/Resident-Evil-Village/ResidentEvilVillage1.jpg"
+                  alt="Portada de Hades"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Terror</span
+                  ><span class="chip anio">2021</span>
+                </div>
+                <h3>Resident Evil Village</h3>
+                <p class="juego-estudio">Capcom</p>
+                <p class="desc">
+                  Terror gótico con un castillo, una aldea y una dama
+                  inolvidable.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--Juegos desde el 2022 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{Elden Ring}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2022"
+              data-cat="rpg"
+              data-titulo="Elden Ring"
+              data-estudio="FromSoftware"
+              data-descripcion="Llevó la fórmula de Dark Souls a un mundo abierto sin marcadores que te lleven de la mano, 
+                con el mundo mítico escrito junto a George R. R. Martin. Tras él, la dificultad y la exploración libre dejaron de ser nicho."
+              data-fecha="25 de febrero de 2022"
+              data-plataformas="PC, PlayStation, Xbox"
+              data-premios="Juego del Año en The Game Awards 2022"
+              data-imagen="images/juegos/EldenRing/EldenRing2.jpg"
+              data-trailer=""
+              data-goty="https://thegameawards.com/rewind/year-2022#winners"
+              data-meta="96"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Elden Ring"
+              >
+                <span class="medalla">GOTY</span>
+                <img
+                  class="poster-juego"
+                  src="images/juegos/EldenRing/EldenRing1.jpg"
+                  alt="Portada de Elden Ring"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">RPG</span
+                  ><span class="chip anio">2022</span>
+                </div>
+                <h3>Elden Ring</h3>
+                <p class="juego-estudio">FromSoftware</p>
+                <p class="desc">
+                  El mundo abierto que le enseñó a los demás a confiar en el
+                  jugador.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{God of War Ragnarök}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2022"
+              data-cat="accion-y-aventura"
+              data-titulo="God of War Ragnarök"
+              data-estudio="Santa Monica Studio"
+              data-descripcion="Cerró el arco nórdico con combate pulido y una relación padre-hijo muy bien escrita. 
+                Es un ejemplo de cómo una gran producción puede apostar por personajes y emociones más que por el espectáculo."
+              data-fecha="9 de noviembre de 2022"
+              data-plataformas="PS4, PS5, PC"
+              data-premios="Nominado al Juego del Año en The Game Awards 2022"
+              data-imagen=""
+              data-trailer=""
+              data-meta="94"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de God of War Ragnarök"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 105"
+                  role="img"
+                  aria-label="Portada pendiente de God of War Ragnarök"
                 >
-                </iframe>
+                  <span class="pf-titulo">God of War Ragnarök</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2022</span>
+                </div>
+                <h3>God of War Ragnarök</h3>
+                <p class="juego-estudio">Santa Monica Studio</p>
+                <p class="desc">Un cierre emocional para Kratos y Atreus.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Vampire Survivors}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2022"
+              data-cat="roguelike"
+              data-titulo="Vampire Survivors"
+              data-estudio="poncle"
+              data-descripcion="Un juego casi sin controles donde tu personaje ataca solo y te llenas de objetos hasta la locura. 
+                Con un diseño sencillo y muchísima rejugabilidad, inspiró a decenas de &#x27;survivors-like&#x27;."
+              data-fecha="20 de octubre de 2022"
+              data-plataformas="PC, consolas y móviles"
+              data-premios="Fenómeno indie de bajo precio"
+              data-imagen=""
+              data-trailer=""
+              data-meta="86"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Vampire Survivors"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 251"
+                  role="img"
+                  aria-label="Portada pendiente de Vampire Survivors"
+                >
+                  <span class="pf-titulo">Vampire Survivors</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Roguelike</span
+                  ><span class="chip anio">2022</span>
+                </div>
+                <h3>Vampire Survivors</h3>
+                <p class="juego-estudio">poncle</p>
+                <p class="desc">Con un solo botón creó un género nuevo.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Stray}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2022"
+              data-cat="accion-y-aventura"
+              data-titulo="Stray"
+              data-estudio="BlueTwelve Studio"
+              data-descripcion="Controlas a un gato que recorre una ciudad cibernética habitada por robots. 
+               Su protagonista tan carismático y su ambientación lo hicieron viral sin necesidad de ser un juego enorme."
+              data-fecha="19 de julio de 2022"
+              data-plataformas="PC, PlayStation (Xbox desde 2023)"
+              data-premios="Nominado al Juego del Año en The Game Awards 2022"
+              data-imagen=""
+              data-trailer=""
+              data-meta="83"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Stray"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 81"
+                  role="img"
+                  aria-label="Portada pendiente de Stray"
+                >
+                  <span class="pf-titulo">Stray</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2022</span>
+                </div>
+                <h3>Stray</h3>
+                <p class="juego-estudio">BlueTwelve Studio</p>
+                <p class="desc">
+                  Una aventura contada desde la altura de un gato callejero.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Horizon Forbidden West}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2022"
+              data-cat="accion-y-aventura"
+              data-titulo="Horizon Forbidden West"
+              data-estudio="Guerrilla Games"
+              data-descripcion="Aloy viaja al Oeste Prohibido en una aventura de mundo abierto con máquinas gigantes, combates variados y 
+            paisajes que mostraron lo que podía hacer PS5. Mejoró la fórmula del primer Horizon en exploración y combate."
+              data-fecha="18 de febrero de 2022"
+              data-plataformas="PS4, PS5, PC"
+              data-premios="Nominado al Juego del Año en The Game Awards 2022"
+              data-imagen=""
+              data-trailer=""
+              data-meta="88"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Horizon Forbidden West"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 18"
+                  role="img"
+                  aria-label="Portada pendiente de Horizon Forbidden West"
+                >
+                  <span class="pf-titulo">Horizon Forbidden West</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2022</span>
+                </div>
+                <h3>Horizon Forbidden West</h3>
+                <p class="juego-estudio">Guerrilla Games</p>
+                <p class="desc">
+                  Aloy, máquinas colosales y un oeste lleno de secretos.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--Juegos desde el 2023 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{Gate 3}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2023"
+              data-cat="rpg"
+              data-titulo="Baldur&#x27;s Gate 3"
+              data-estudio="Larian Studios"
+              data-descripcion="Un RPG basado en Dungeons &amp; Dragons con una libertad de decisiones y reactividad impresionantes. 
+            Subió el listón de lo que se espera de un RPG en reactividad y libertad de decisión."
+              data-fecha="3 de agosto de 2023"
+              data-plataformas="PC, PS5, Xbox Series"
+              data-premios="Juego del Año en The Game Awards 2023"
+              data-imagen="images/juegos/BaldursGate3/BaldursGate32.jpg"
+              data-trailer=""
+              data-goty="https://thegameawards.com/rewind/year-2023#winners"
+              data-meta="96"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Baldur&#x27;s Gate 3"
+              >
+                <span class="medalla">GOTY</span>
+                <img
+                  class="poster-juego"
+                  src="images/juegos/BaldursGate3/BaldursGate31.jpg"
+                  alt="Portada de Baldur&#x27;s Gate 3"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">RPG</span
+                  ><span class="chip anio">2023</span>
+                </div>
+                <h3>Baldur&#x27;s Gate 3</h3>
+                <p class="juego-estudio">Larian Studios</p>
+                <p class="desc">
+                  Casi cualquier idea que se te ocurra, el juego la contempla.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{The Legend of Zelda: Tears of the Kingdom}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2023"
+              data-cat="accion-y-aventura"
+              data-titulo="The Legend of Zelda: Tears of the Kingdom"
+              data-estudio="Nintendo EPD"
+              data-descripcion="Tomó el mundo de Breath of the Wild y le sumó el cielo y el subsuelo, además de herramientas para construir 
+            vehículos y artefactos. La comunidad inventó soluciones y máquinas que ni sus creadores imaginaron."
+              data-fecha="12 de mayo de 2023"
+              data-plataformas="Switch"
+              data-premios="Vendió más de 10 millones de copias en solo tres días"
+              data-imagen=""
+              data-trailer=""
+              data-meta="96"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de The Legend of Zelda: Tears of the Kingdom"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 89"
+                  role="img"
+                  aria-label="Portada pendiente de The Legend of Zelda: Tears of the Kingdom"
+                >
+                  <span class="pf-titulo"
+                    >The Legend of Zelda: Tears of the Kingdom</span
+                  >
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2023</span>
+                </div>
+                <h3>The Legend of Zelda: Tears of the Kingdom</h3>
+                <p class="juego-estudio">Nintendo EPD</p>
+                <p class="desc">
+                  Construir, fusionar y volar: la creatividad como mecánica
+                  principal.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Resident Evil 4 (remake)}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2023"
+              data-cat="terror"
+              data-titulo="Resident Evil 4 (remake)"
+              data-estudio="Capcom"
+              data-descripcion="Modernizó el control y la tensión de un título de 2005 mejorando el ritmo y expandiendo a sus 
+            personajes. Mostró cómo se hace un remake que respeta y a la vez renueva."
+              data-fecha="24 de marzo de 2023"
+              data-plataformas="PC, PlayStation, Xbox"
+              data-premios="Considerado uno de los mejores remakes"
+              data-imagen=""
+              data-trailer=""
+              data-meta="93"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Resident Evil 4 (remake)"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 288"
+                  role="img"
+                  aria-label="Portada pendiente de Resident Evil 4 (remake)"
+                >
+                  <span class="pf-titulo">Resident Evil 4 (remake)</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Terror</span
+                  ><span class="chip anio">2023</span>
+                </div>
+                <h3>Resident Evil 4 (remake)</h3>
+                <p class="juego-estudio">Capcom</p>
+                <p class="desc">Un clásico rehecho sin perder su alma.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Super Mario Bros. Wonder}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2023"
+              data-cat="plataformas"
+              data-titulo="Super Mario Bros. Wonder"
+              data-estudio="Nintendo EPD"
+              data-descripcion="Las &#x27;Flores Maravilla&#x27; transforman los niveles en cuestión de segundos: el mundo se estira, 
+            cambia de ritmo o se convierte en un musical. Después de más de una década, la fórmula 2D volvió a sentirse fresca."
+              data-fecha="20 de octubre de 2023"
+              data-plataformas="Switch"
+              data-premios="Nuevo aire para el Mario en 2D"
+              data-imagen=""
+              data-trailer=""
+              data-meta="92"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Super Mario Bros. Wonder"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 282"
+                  role="img"
+                  aria-label="Portada pendiente de Super Mario Bros. Wonder"
+                >
+                  <span class="pf-titulo">Super Mario Bros. Wonder</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Plataformas</span
+                  ><span class="chip anio">2023</span>
+                </div>
+                <h3>Super Mario Bros. Wonder</h3>
+                <p class="juego-estudio">Nintendo EPD</p>
+                <p class="desc">
+                  Cada nivel esconde una sorpresa que cambia las reglas.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Alan Wake 2}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2023"
+              data-cat="terror"
+              data-titulo="Alan Wake 2"
+              data-estudio="Remedy Entertainment"
+              data-descripcion="Alterna dos protagonistas y mezcla lo real con lo literario en un thriller sobrenatural. 
+            Remedy apostó fuerte por un formato narrativo extraño y el público lo recompensó."
+              data-fecha="27 de octubre de 2023"
+              data-plataformas="PC, PS5, Xbox Series"
+              data-premios="Un hito del terror narrativo"
+              data-imagen=""
+              data-trailer=""
+              data-meta="89"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Alan Wake 2"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 286"
+                  role="img"
+                  aria-label="Portada pendiente de Alan Wake 2"
+                >
+                  <span class="pf-titulo">Alan Wake 2</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Terror</span
+                  ><span class="chip anio">2023</span>
+                </div>
+                <h3>Alan Wake 2</h3>
+                <p class="juego-estudio">Remedy Entertainment</p>
+                <p class="desc">
+                  Terror psicológico que juega con la realidad y la ficción.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--Juegos desde el 2024 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{Astro Bot}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2024"
+              data-cat="plataformas"
+              data-titulo="Astro Bot"
+              data-estudio="Team Asobi"
+              data-descripcion="Es a la vez un platformer imaginativo y un repaso de la historia de la consola, con cameos 
+            de personajes y guiños de varias generaciones. Demostró que la diversión inmediata sigue ganando premios."
+              data-fecha="6 de septiembre de 2024"
+              data-plataformas="PS5"
+              data-premios="Juego del Año en The Game Awards 2024"
+              data-imagen="images/juegos/AstroBot/AstroBot2.jpg"
+              data-trailer=""
+              data-goty="https://thegameawards.com/rewind/year-2024#winners"
+              data-meta="94"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Astro Bot"
+              >
+                <span class="medalla">GOTY</span>
+                <img
+                  class="poster-juego"
+                  src="images/juegos/AstroBot/AstroBot1.jpg"
+                  alt="Portada de Astro Bot"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Plataformas</span
+                  ><span class="chip anio">2024</span>
+                </div>
+                <h3>Astro Bot</h3>
+                <p class="juego-estudio">Team Asobi</p>
+                <p class="desc">Un homenaje a PlayStation lleno de ideas.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Metaphor: ReFantazio}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2024"
+              data-cat="rpg"
+              data-titulo="Metaphor: ReFantazio"
+              data-estudio="Atlus"
+              data-descripcion="El equipo de Persona crea un mundo nuevo de fantasía con un sistema de combate por turnos muy 
+            dinámico y una dirección artística muy particular. Un debut sólido para una nueva franquicia."
+              data-fecha="11 de octubre de 2024"
+              data-plataformas="PC, PlayStation, Xbox"
+              data-premios="Nominado al Juego del Año en The Game Awards 2024"
+              data-imagen=""
+              data-trailer=""
+              data-meta="94"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Metaphor: ReFantazio"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 313"
+                  role="img"
+                  aria-label="Portada pendiente de Metaphor: ReFantazio"
+                >
+                  <span class="pf-titulo">Metaphor: ReFantazio</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">RPG</span
+                  ><span class="chip anio">2024</span>
+                </div>
+                <h3>Metaphor: ReFantazio</h3>
+                <p class="juego-estudio">Atlus</p>
+                <p class="desc">
+                  Un JRPG de fantasía con ideas políticas y mucho estilo.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Balatro}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2024"
+              data-cat="roguelike"
+              data-titulo="Balatro"
+              data-estudio="LocalThunk"
+              data-descripcion="Un roguelike de cartas donde combinas manos de póker con comodines que rompen las reglas. 
+            Su sencillez adictiva lo hizo triunfar con un equipo de una sola persona."
+              data-fecha="20 de febrero de 2024"
+              data-plataformas="PC, consolas y móviles"
+              data-premios="Nominado al Juego del Año en The Game Awards 2024"
+              data-imagen=""
+              data-trailer=""
+              data-meta="90"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Balatro"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 349"
+                  role="img"
+                  aria-label="Portada pendiente de Balatro"
+                >
+                  <span class="pf-titulo">Balatro</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Roguelike</span
+                  ><span class="chip anio">2024</span>
+                </div>
+                <h3>Balatro</h3>
+                <p class="juego-estudio">LocalThunk</p>
+                <p class="desc">
+                  Poker, comodines y mucha &#x27;una partida más&#x27;.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Black Myth: Wukong}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2024"
+              data-cat="accion-y-aventura"
+              data-titulo="Black Myth: Wukong"
+              data-estudio="Game Science"
+              data-descripcion="Adapta la novela clásica china con combates exigentes, jefes espectaculares y una producción visual 
+            impresionante. Se volvió símbolo de la nueva ola de superproducciones desde China."
+              data-fecha="20 de agosto de 2024"
+              data-plataformas="PC, PS5 (Xbox desde 2025)"
+              data-premios="Nominado al Juego del Año en The Game Awards 2024"
+              data-imagen=""
+              data-trailer=""
+              data-meta="82"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Black Myth: Wukong"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 2"
+                  role="img"
+                  aria-label="Portada pendiente de Black Myth: Wukong"
+                >
+                  <span class="pf-titulo">Black Myth: Wukong</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2024</span>
+                </div>
+                <h3>Black Myth: Wukong</h3>
+                <p class="juego-estudio">Game Science</p>
+                <p class="desc">
+                  El &#x27;Viaje al Oeste&#x27; llevado a la acción de gran
+                  presupuesto.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Helldivers 2}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2024"
+              data-cat="shooter"
+              data-titulo="Helldivers 2"
+              data-estudio="Arrowhead Game Studios"
+              data-descripcion="Un shooter cooperativo para cuatro con guerra galáctica conjunta y un humor satírico muy marcado. 
+            El fuego amigo y la comunidad coordinando objetivos globales lo hicieron un fenómeno."
+              data-fecha="8 de febrero de 2024"
+              data-plataformas="PC, PS5"
+              data-premios="Shooter cooperativo viral de 2024"
+              data-imagen=""
+              data-trailer=""
+              data-meta="82"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Helldivers 2"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 284"
+                  role="img"
+                  aria-label="Portada pendiente de Helldivers 2"
+                >
+                  <span class="pf-titulo">Helldivers 2</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Shooter</span
+                  ><span class="chip anio">2024</span>
+                </div>
+                <h3>Helldivers 2</h3>
+                <p class="juego-estudio">Arrowhead Game Studios</p>
+                <p class="desc">
+                  Democracia gestionada, fuego amigo y mucho caos.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--Juegos desde el 2025 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{Expedition 33}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2025"
+              data-cat="rpg"
+              data-titulo="Clair Obscur: Expedition 33"
+              data-estudio="Sandfall Interactive"
+              data-descripcion="El primer juego de un estudio francés combinó combate por turnos con esquives y paradas en tiempo real, 
+            y un mundo inspirado en la Belle Époque. Arrasó en The Game Awards 2025 con 9 premios, un récord."
+              data-fecha="24 de abril de 2025"
+              data-plataformas="PC, PS5, Xbox Series"
+              data-premios="Juego del Año en The Game Awards 2025 (récord de 9 premios)"
+              data-imagen="images/juegos/ClairObscur/ClairObscur2.jpg"
+              data-trailer=""
+              data-goty="https://thegameawards.com/rewind/year-2025#winners"
+              data-meta="92"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Clair Obscur: Expedition 33"
+              >
+                <span class="medalla">GOTY</span>
+                <img
+                  class="poster-juego"
+                  src="images/juegos/ClairObscur/ClairObscur1.jpg"
+                  alt="Portada de Clair Obscur: Expedition 33"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">RPG</span
+                  ><span class="chip anio">2025</span>
+                </div>
+                <h3>Clair Obscur: Expedition 33</h3>
+                <p class="juego-estudio">Sandfall Interactive</p>
+                <p class="desc">
+                  Un RPG por turnos con alma de ópera y reflejos de acción.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Hades II}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2025"
+              data-cat="roguelike"
+              data-titulo="Hades II"
+              data-estudio="Supergiant Games"
+              data-descripcion="Tras un acceso anticipado en 2024, la secuela llegó a su versión final con nuevas armas, dioses y un sistema de magia más profundo. Reafirmó a Supergiant como referente del género."
+              data-fecha="25 de septiembre de 2025"
+              data-plataformas="PC y consolas"
+              data-premios="Versión 1.0 en septiembre de 2025 tras acceso anticipado"
+              data-imagen=""
+              data-trailer=""
+              data-meta="95"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Hades II"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 303"
+                  role="img"
+                  aria-label="Portada pendiente de Hades II"
+                >
+                  <span class="pf-titulo">Hades II</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Roguelike</span
+                  ><span class="chip anio">2025</span>
+                </div>
+                <h3>Hades II</h3>
+                <p class="juego-estudio">Supergiant Games</p>
+                <p class="desc">
+                  Melinoë continúa el legado con magia y brujería.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Hollow Knight: Silksong}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2025"
+              data-cat="accion-y-aventura"
+              data-titulo="Hollow Knight: Silksong"
+              data-estudio="Team Cherry"
+              data-descripcion="Anunciada en 2019 y lanzada en septiembre de 2025, la secuela del metroidvania indie más querido llegó con un mapa enorme, jefes exigentes y una protagonista ágil. Rompió récords de expectativa."
+              data-fecha="4 de septiembre de 2025"
+              data-plataformas="PC y consolas"
+              data-premios="Una de las secuelas más esperadas de la década"
+              data-imagen=""
+              data-trailer=""
+              data-meta="91"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Hollow Knight: Silksong"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 286"
+                  role="img"
+                  aria-label="Portada pendiente de Hollow Knight: Silksong"
+                >
+                  <span class="pf-titulo">Hollow Knight: Silksong</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2025</span>
+                </div>
+                <h3>Hollow Knight: Silksong</h3>
+                <p class="juego-estudio">Team Cherry</p>
+                <p class="desc">Seis años de espera para volar con Hornet.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{split Fiction}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2025"
+              data-cat="accion-y-aventura"
+              data-titulo="Split Fiction"
+              data-estudio="Hazelight Studios"
+              data-descripcion="Hazelight vuelve a apostar por el cooperativo obligatorio con niveles que saltan entre ciencia ficción y fantasía. Cada capítulo reinventa su mecánica con mucha imaginación."
+              data-fecha="6 de marzo de 2025"
+              data-plataformas="PC, PlayStation, Xbox, Switch 2"
+              data-premios="Nueva joya cooperativa de los creadores de It Takes Two"
+              data-imagen=""
+              data-trailer=""
+              data-meta="91"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Split Fiction"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 342"
+                  role="img"
+                  aria-label="Portada pendiente de Split Fiction"
+                >
+                  <span class="pf-titulo">Split Fiction</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2025</span>
+                </div>
+                <h3>Split Fiction</h3>
+                <p class="juego-estudio">Hazelight Studios</p>
+                <p class="desc">
+                  Dos escritoras, dos mundos, un solo mando por jugador.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Ghost of Yōtei}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2025"
+              data-cat="accion-y-aventura"
+              data-titulo="Ghost of Yōtei"
+              data-estudio="Sucker Punch Productions"
+              data-descripcion="Sucker Punch traslada la fórmula de Ghost of Tsushima a la región de Ezo, con una nueva protagonista, combate más variado y paisajes muy cuidados."
+              data-fecha="2 de octubre de 2025"
+              data-plataformas="PS5"
+              data-premios="Gran exclusivo de PS5 en 2025"
+              data-imagen=""
+              data-trailer=""
+              data-meta="87"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Ghost of Yōtei"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 308"
+                  role="img"
+                  aria-label="Portada pendiente de Ghost of Yōtei"
+                >
+                  <span class="pf-titulo">Ghost of Yōtei</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2025</span>
+                </div>
+                <h3>Ghost of Yōtei</h3>
+                <p class="juego-estudio">Sucker Punch Productions</p>
+                <p class="desc">Samurái y venganza en el Japón de 1603.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--Juegos desde el 2026 { 5 juegos desde el goty hasta el top 5 }-->
+            <!--{Grand Theft Auto VI}-->
+
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2026"
+              data-cat="accion-y-aventura"
+              data-titulo="Grand Theft Auto VI"
+              data-estudio="Rockstar Games"
+              data-descripcion="El esperado regreso de Rockstar a Vice City estrenó el 19 de noviembre de 2026 con una Metascore de 99, 
+            empatada con Ocarina of Time como la más alta de la historia de Metacritic. Su lanzamiento coincidió con el cierre del año, 
+            así que aún no entra en la conversación de The Game Awards 2026."
+              data-fecha="19 de noviembre de 2026"
+              data-plataformas="PS5, Xbox Series X|S"
+              data-premios="Metascore 99 · el juego mejor reseñado de 2026"
+              data-imagen="images/juegos/GTAVI/GTAVI2.jpg"
+              data-trailer=""
+              data-meta="99"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Grand Theft Auto VI"
+              >
+                <img
+                  class="poster-juego"
+                  src="images/juegos/GTAVI/GTAVI1.jpg"
+                  alt="Portada de Grand Theft Auto VI"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                />
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2026</span>
+                </div>
+                <h3>Grand Theft Auto VI</h3>
+                <p class="juego-estudio">Rockstar Games</p>
+                <p class="desc">
+                  Vice City vuelve, trece años después de GTA V.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+
+            <!--{Forza Horizon 6}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2026"
+              data-cat="carreras"
+              data-titulo="Forza Horizon 6"
+              data-estudio="Playground Games"
+              data-descripcion="La saga de carreras abierta cambia de país: ahora recorre Japón. Lideró la lista de Metacritic de la primera mitad de 2026, empatado con Mina The Hollower."
+              data-fecha="19 de mayo de 2026"
+              data-plataformas="Xbox y PC (PS5 después)"
+              data-premios="Metacritic 90 · líder del primer semestre de 2026"
+              data-imagen=""
+              data-trailer=""
+              data-meta="90"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Forza Horizon 6"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 297"
+                  role="img"
+                  aria-label="Portada pendiente de Forza Horizon 6"
+                >
+                  <span class="pf-titulo">Forza Horizon 6</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Carreras</span
+                  ><span class="chip anio">2026</span>
+                </div>
+                <h3>Forza Horizon 6</h3>
+                <p class="juego-estudio">Playground Games</p>
+                <p class="desc">El festival de coches llega a Japón.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Mina the Hollower}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2026"
+              data-cat="accion-y-aventura"
+              data-titulo="Mina the Hollower"
+              data-estudio="Yacht Club Games"
+              data-descripcion="Una aventura de acción con estética retro creada por Yacht Club Games, el estudio de Shovel Knight. Llegó al primer lugar de la lista de Metacritic junto a Forza Horizon 6."
+              data-fecha="29 de mayo de 2026"
+              data-plataformas="PC y consolas"
+              data-premios="Metacritic 90 · empate en el primer puesto del primer semestre de 2026"
+              data-imagen=""
+              data-trailer=""
+              data-meta="90"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Mina the Hollower"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 148"
+                  role="img"
+                  aria-label="Portada pendiente de Mina the Hollower"
+                >
+                  <span class="pf-titulo">Mina the Hollower</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Acción y aventura</span
+                  ><span class="chip anio">2026</span>
+                </div>
+                <h3>Mina the Hollower</h3>
+                <p class="juego-estudio">Yacht Club Games</p>
+                <p class="desc">El nuevo salto del estudio de Shovel Knight.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{Pokémon Pokopia}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2026"
+              data-cat="simulacion"
+              data-titulo="Pokémon Pokopia"
+              data-estudio="The Pokémon Company · Nintendo"
+              data-descripcion="Un giro de la franquicia hacia la simulación relajada, pensada para Nintendo Switch 2. La crítica lo ubicó entre los mejores del primer semestre de 2026."
+              data-fecha="5 de marzo de 2026"
+              data-plataformas="Switch 2"
+              data-premios="Metacritic 89 · primer semestre de 2026"
+              data-imagen=""
+              data-trailer=""
+              data-meta="89"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Pokémon Pokopia"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 116"
+                  role="img"
+                  aria-label="Portada pendiente de Pokémon Pokopia"
+                >
+                  <span class="pf-titulo">Pokémon Pokopia</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Simulación</span
+                  ><span class="chip anio">2026</span>
+                </div>
+                <h3>Pokémon Pokopia</h3>
+                <p class="juego-estudio">The Pokémon Company · Nintendo</p>
+                <p class="desc">Pokémon en versión tranquila y creativa.</p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+            <!--{resident Evil Requiem}-->
+            <article
+              class="juego"
+              tabindex="0"
+              data-anio="2026"
+              data-cat="terror"
+              data-titulo="Resident Evil Requiem"
+              data-estudio="Capcom"
+              data-descripcion="Capcom mantuvo su racha de calidad con Requiem, estrenado en febrero de 2026. Fue uno de los juegos de terror mejor valorados del año según Metacritic."
+              data-fecha="27 de febrero de 2026"
+              data-plataformas="PC y consolas"
+              data-premios="Metacritic 89 · primer semestre de 2026"
+              data-imagen=""
+              data-trailer=""
+              data-meta="89"
+            >
+              <a
+                class="juego-media"
+                href="#"
+                aria-label="Ver detalles de Resident Evil Requiem"
+              >
+                <span
+                  class="poster-falso"
+                  style="--tono: 342"
+                  role="img"
+                  aria-label="Portada pendiente de Resident Evil Requiem"
+                >
+                  <span class="pf-titulo">Resident Evil Requiem</span>
+                  <span class="pf-detalle">Portada pendiente</span>
+                </span>
+              </a>
+              <div class="juego-cuerpo">
+                <div class="chips">
+                  <span class="chip">Terror</span
+                  ><span class="chip anio">2026</span>
+                </div>
+                <h3>Resident Evil Requiem</h3>
+                <p class="juego-estudio">Capcom</p>
+                <p class="desc">
+                  La saga de Capcom vuelve con otra entrega muy bien recibida.
+                </p>
+                <div class="juego-acciones">
+                  <a class="boton chico" href="#">Ver detalles</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!--Ventana de informacion del juego-->
+          <div class="modal-juego" id="modalJuego" hidden>
+            <div
+              class="modal-contenido"
+              role="dialog"
+              aria-labelledby="modalTitulo"
+            >
+              <button
+                class="modal-cerrar"
+                id="cerrarModal"
+                type="button"
+                aria-label="Cerrar ventana"
+              >
+                &times;
+              </button>
+              <div class="modal-portada">
+                <!--ijmagen de portada-->
+                <img id="modalImagen" src="" alt="" />
+              </div>
+              <div class="modal-informacion">
+                <div class="modal-principal">
+                  <div class="modal-chips">
+                    <span id="modalCategoria"></span>
+                    <span id="modalAnio"></span>
+                    <span id="modalFecha"></span>
+                  </div>
+                  <h2 id="modalTitulo"></h2>
+                  <p id="modalDescripcion"></p>
+                  <div class="modal-botones">
+                    <a
+                      id="modalWeb"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Página oficial
+                    </a>
+
+                    <a
+                      id="modalSteam"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Ver en Steam
+                    </a>
+                    <a
+                      id="modalGoty"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      The Game Awards
+                    </a>
+                  </div>
+                </div>
+                <div class="modal-datos">
+                  <div>
+                    <span>Categoria</span>
+                    <p id="modalCategoriaDato"></p>
+                  </div>
+                  <div>
+                    <span>Año de lanzamiento</span>
+                    <p id="modalAnioDato"></p>
+                  </div>
+                  <div>
+                    <span>Desarrolladores</span>
+                    <p id="modalEstudio"></p>
+                  </div>
+                  <div>
+                    <span>Plataformas</span>
+                    <p id="modalPlataformas"></p>
+                  </div>
+                  <div>
+                    <span>Premios</span>
+                    <p id="modalPremios"></p>
+                  </div>
+                </div>
+              </div>
+              <div class="modal-trailer">
+                <!--Seccion de Trasiler-->
+                <h3>tráilers</h3>
+                <div class="trailer-contenido" id="trailerContenido">
+                  <p id="trailerMensaje">
+                    Ver mas acerca del trailer del juego.
+                  </p>
+                  <iframe
+                    id="modalTrailer"
+                    src=""
+                    title="Trailer del viedoJuego"
+                    allowfullscreen
+                    loading="lazy"
+                  >
+                  </iframe>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        </section>
       </section>
     </main>
-    <footer>
-      <p>
+    <footer class="footer">
+      <div class="contenedor footer-grid">
+        <div>
+          <p class="logo logo-footer">THE BEST <b>GAMES</b></p>
+          <p class="footer-texto">
+            Una página pensada para reunir la información de los mejores juegos
+            de cada año, desde 2020 hasta 2026, tomando como referencia a los
+            ganadores y nominados en la pagina oficial The Game Awards donde
+            entregan el goty del juego mas popular elegido por la comunidad
+            gaming.
+          </p>
+        </div>
+      </div>
+      <p class="derechos">
         Todos los derechos reservados &copy; Anthony Obando Pilco y Pedro
         Enrique Villon
+      </p>
+      <p class="derechos aviso">
+        Los nombres, logotipos, imágenes y tráilers de los videojuegos
+        pertenecen a sus respectivos desarrolladores y editores (Rockstar Games,
+        Nintendo, Sony, Capcom, etc.). Sitio con fines educativos y sin fines de
+        lucro.
       </p>
     </footer>
     <script src="js/juego.js"></script>
