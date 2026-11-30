@@ -1,16 +1,10 @@
-
-/* ==========================================
-   1. SELECCIONAR LOS ELEMENTOS DEL HTML
-========================================== */
 // Filtros de año
 const filtrosAnio = document.querySelectorAll('input[name="anio"]');
 // Lista desplegable de categorías
 const filtroCategoria = document.querySelector("#categoria");
 // Todas las tarjetas de videojuegos
 const juegos = document.querySelectorAll(".juego");
-/* ==========================================
-   2. CARGAR LAS CATEGORÍAS AUTOMÁTICAMENTE
-========================================== */
+/*   CARGAR LAS CATEGORÍAS AUTOMÁTICAMENTE  */
 function cargarCategorias() {
     // Guardamos las categorías sin repetirlas
     const categorias = new Map();
@@ -35,9 +29,7 @@ function cargarCategorias() {
         filtroCategoria.appendChild(opcion);
     });
 }
-/* ==========================================
-   3. FILTRAR LOS VIDEOJUEGOS
-========================================== */
+/*  FILTRAR LOS VIDEOJUEGOS */
 function filtrarJuegos() {
     // Obtener el año seleccionado
     const anioSeleccionado = document.querySelector(
@@ -66,9 +58,7 @@ function filtrarJuegos() {
     });
     actualizarBotones();
 }
-/* ==========================================
-   4. CAMBIAR EL ESTILO DEL AÑO SELECCIONADO
-========================================== */
+/*  CAMBIAR EL ESTILO DEL AÑO SELECCIONADO */
 function actualizarBotones() {
     filtrosAnio.forEach((radio) => {
         const etiqueta = document.querySelector(
@@ -79,12 +69,9 @@ function actualizarBotones() {
         }
     });
 }
-/* ==========================================
-   5. ELEMENTOS DEL MODAL
-========================================== */
+/*  ELEMENTOS DEL MODAL */
 const modal = document.querySelector("#modalJuego");
 const botonCerrar = document.querySelector("#cerrarModal");
-
 const modalImagen = document.querySelector("#modalImagen");
 const modalTitulo = document.querySelector("#modalTitulo");
 const modalDescripcion = document.querySelector("#modalDescripcion");
@@ -92,27 +79,18 @@ const modalDescripcion = document.querySelector("#modalDescripcion");
 const modalWeb = document.querySelector("#modalWeb");
 const modalSteam = document.querySelector("#modalSteam");
 const modalGoty = document.querySelector("#modalGoty");
-
 const modalCategoria = document.querySelector("#modalCategoria");
 const modalAnio = document.querySelector("#modalAnio");
 const modalFecha = document.querySelector("#modalFecha");
-
 const modalCategoriaDato = document.querySelector("#modalCategoriaDato");
 const modalAnioDato = document.querySelector("#modalAnioDato");
 const modalEstudio = document.querySelector("#modalEstudio");
 const modalPlataformas = document.querySelector("#modalPlataformas");
 const modalPremios = document.querySelector("#modalPremios");
-
 const modalTrailer = document.querySelector("#modalTrailer");
 const trailerMensaje = document.querySelector("#trailerMensaje");
-
-
-
-
 let tarjetaAnterior = null;
-/* ==========================================
-   6. ABRIR EL MODAL
-========================================== */
+/* ABRIR EL MODAL  */
 function abrirModal(juego) {
     // Guardar la tarjeta desde la que abrimos el modal
     tarjetaAnterior = juego;
@@ -129,15 +107,11 @@ function abrirModal(juego) {
     modalWeb.hidden = !datos.web;
     modalSteam.hidden = !datos.steam;
     modalGoty.hidden = !datos.goty;
-
-
-
     modalCategoria.textContent =
         juego.querySelector(".chips .chip:not(.anio)").textContent;
 
     modalAnio.textContent = datos.anio;
     modalFecha.textContent = datos.fecha || "Fecha no disponible";
-
     modalCategoriaDato.textContent = modalCategoria.textContent;
     modalAnioDato.textContent = datos.anio;
     modalEstudio.textContent = datos.estudio || "No especificado";
@@ -148,7 +122,6 @@ function abrirModal(juego) {
     modalImagen.alt = "Imagen de " + datos.titulo;
     // Comprobar si el videojuego tiene tráiler
     if (datos.trailer) {
-
         modalTrailer.src = datos.trailer;
         trailerMensaje.style.display = "none";
     } else {
@@ -164,9 +137,7 @@ function abrirModal(juego) {
     // Llevar el foco al botón de cerrar
     botonCerrar.focus();
 }
-/* ==========================================
-   7. CERRAR EL MODAL
-========================================= */
+/* CERRAR EL MODAL */
 function cerrarModal() {
     modal.hidden = true;
     // Detener el video al cerrar la ventana
@@ -178,9 +149,7 @@ function cerrarModal() {
         tarjetaAnterior.focus();
     }
 }
-/* ==========================================
-   8. DETECTAR CLICS EN LAS TARJETAS
-========================================== */
+/* DETECTAR CLICS EN LAS TARJETAS */
 juegos.forEach((juego) => {
     // Abrir el modal al seleccionar una tarjeta
     juego.addEventListener("click", (evento) => {
@@ -201,9 +170,7 @@ juegos.forEach((juego) => {
         }
     });
 });
-/* ==========================================
-   9. EVENTOS PARA CERRAR EL MODAL
-========================================= */
+/*  EVENTOS PARA CERRAR EL MODAL  */
 // Cerrar con el botón X
 botonCerrar.addEventListener("click", cerrarModal);
 // Cerrar al pulsar fuera de la ventana
@@ -218,18 +185,14 @@ document.addEventListener("keydown", (evento) => {
         cerrarModal();
     }
 });
-/* ==========================================
-   10. ACTIVAR LOS FILTROS
-========================================== */
+/* ACTIVAR LOS FILTROS */
 // Escuchar cambios en los años
 filtrosAnio.forEach((radio) => {
     radio.addEventListener("change", filtrarJuegos);
 });
 // Escuchar cambios en las categorías
 filtroCategoria.addEventListener("change", filtrarJuegos);
-/* ==========================================
-   11. INICIAR EL CATÁLOGO
-========================================== */
+/* INICIAR EL CATÁLOGO */
 // Cargar las categorías que existen en las tarjetas
 cargarCategorias();
 // Aplicar los filtros iniciales (2020 y todas las categorías)

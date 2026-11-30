@@ -33,7 +33,6 @@ function leerTexto(e) {
   if (errorAnterior) {
     errorAnterior.remove();
   }
- 
 }
 const datos = {
     nombre: "",
@@ -43,8 +42,6 @@ const datos = {
     mensaje: "",
     acepto: false
 }
-
-
 //Eventos de formulario
 const formulario = document.querySelector("#form-contacto");
 formulario.addEventListener("submit", function(evento){
@@ -70,7 +67,6 @@ formulario.addEventListener("submit", function(evento){
         mostrarError(correo, "Ingresa un correo válido (ej: nombre@correo.com).");
         hayError = true;
     }
-
     // VALIDAR TELEFONO (OPCIONAL)
     if (datos.telefono.trim() !== "") {
         if (!/^[0-9]+$/.test(datos.telefono)) {
@@ -161,7 +157,6 @@ function mostrarExito() {
     });
 
 }
-
 // Seleccionar todos los botones del acordeón
 const botonesAcordeon = document.querySelectorAll(".acordeon-boton");
 botonesAcordeon.forEach(function(boton){

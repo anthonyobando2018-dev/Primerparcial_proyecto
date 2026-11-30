@@ -1,6 +1,5 @@
 "use strict";
-
-/* ---------- 1. Datos del carrusel ---------- */
+/* ---Datos del carrusel --- */
 const campeones = [
   { etiqueta: "GOTY 2020", titulo: "The Last of Us Part II", info: "Acción y aventura · Naughty Dog", anio: 2020, imagen: "images/juegos/2020/TheLastofUs/TheLastOfUsPartII2.jpg" },
   { etiqueta: "GOTY 2021", titulo: "It Takes Two", info: "Plataformas · Hazelight Studios", anio: 2021, imagen: "images/juegos/2021/ItTkaeTwo/ItTakeTwo2.jpg" },
@@ -17,7 +16,7 @@ const slider = document.querySelector("#slider");
 let actual = 0;
 let temporizador = null;
 
-/* ---------- 2. Crear diapositivas y puntos ---------- */
+/* -- Crear diapositivas y puntos -- */
 campeones.forEach((juego, i) => {
   const fig = document.createElement("figure");
   fig.className = "slide" + (i === 0 ? " activa" : "");
@@ -43,7 +42,7 @@ campeones.forEach((juego, i) => {
 const slides = contenedorSlides.querySelectorAll(".slide");
 const puntos = contenedorDots.querySelectorAll("button");
 
-/* ---------- 3. Navegación ---------- */
+/* -- Navegación -- */
 function irA(n) {
   slides[actual].classList.remove("activa");
   puntos[actual].removeAttribute("aria-current");
@@ -68,7 +67,7 @@ slider.addEventListener("keydown", (e) => {
 puntos[0].setAttribute("aria-current", "true");
 reiniciar();
 
-/* ---------- 4. Contadores animados (se activan al verse) ---------- */
+/* -- Contadores animados (se activan al verse) -- */
 const contadores = document.querySelectorAll("[data-contador]");
 const observador = new IntersectionObserver((entradas) => {
   entradas.forEach((entrada) => {

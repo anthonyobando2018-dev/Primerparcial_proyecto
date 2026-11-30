@@ -377,8 +377,6 @@ p {
 .lenguaje:hover .iconos { 
     transform: scale(1.1); 
 }
-
-
 /* ---------- 9. Línea de tiempo (tarjetas por año) ---------- */
 .anios { display: grid; gap: 1.6rem; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); }
 .anio-card a {
@@ -771,9 +769,9 @@ textarea.input-text {
     margin-top: auto; 
 }
 
-/* =========================
+/* 
    MODAL DE VIDEOJUEGOS
-========================= */
+ */
 
 /* Fondo oscuro que cubre toda la página */
 .modal-juego {
@@ -1335,10 +1333,8 @@ textarea.input-text {
 :root[data-tema="claro"] .footer a {
     color: var(--acento);
 }
-/* =========================================
-   RESPONSIVE - CELULARES Y TABLETS
-   Punto de quiebre: 768px
-========================================= */
+/* 
+   RESPONSIVE - CELULARES Y TABLETS Punto de quiebre: 768px */
 
 @media (max-width: 767px) {
     /* Contenedores */
