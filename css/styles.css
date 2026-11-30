@@ -675,7 +675,7 @@ textarea.input-text {
     gap: 2rem;
     align-items: stretch;
     padding-bottom: 6rem;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
 }
 .juego {
     display: flex;

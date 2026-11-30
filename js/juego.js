@@ -59,7 +59,7 @@ function filtrarJuegos() {
             categoriaJuego === categoriaSeleccionada;
         // Mostrar solamente los juegos que coincidan
         if (coincideAnio && coincideCategoria) {
-            juego.style.display = "";
+            juego.style.display = "flex";
         } else {
             juego.style.display = "none";
         }
