@@ -90,6 +90,9 @@ formulario.addEventListener("submit", function(evento){
     if (datos.mensaje.trim() === "") {
         mostrarError(mensaje, "Escribe un mensaje");
         hayError = true;
+    } else if (datos.mensaje.trim().length < 20) {
+        mostrarError(mensaje, "El mensaje debe tener al menos 20 caracteres");
+        hayError = true;
     }
 
     if (!datos.acepto) {

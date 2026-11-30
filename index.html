@@ -27,12 +27,22 @@
             <a href="index.html" aria-current="page">Inicio</a>
             <a href="juegos.html">Archivo</a>
             <a href="contacto.html">Contacto</a>
+            <button
+              class="boton-modo"
+              id="cambiar-modo"
+              type="button"
+              aria-label="Cambiar a modo claro"
+              title="Cambiar modo"
+            >
+              <span class="modo-icono" aria-hidden="true">☀</span>
+              <span class="modo-texto">Modo claro</span>
+            </button>
           </nav>
         </div>
       </div>
     </header>
 
-    <main class="contenedor">
+    <main>
       <section class="hero" aria-labelledby="titulo-hero">
         <div class="contenido-hero contenedor">
           <span class="insignia">The Game Awards · 2020 – 2026</span>
@@ -53,7 +63,6 @@
 
       <section
         id="coronados"
-        class="campeones"
         class="seccion contenedor campeones"
         aria-labelledby="t-campeones"
       >
@@ -393,12 +402,24 @@
         </div>
       </section>
     </main>
-    <footer>
-      <p>
+    <footer class="footer">
+      <div class="contenedor footer-grid">
+        <div>
+          <p class="logo logo-footer">THE BEST <b>GAMES</b></p>
+          <p class="footer-texto">
+            Una página pensada para reunir la información de los mejores juegos
+            de cada año, desde 2020 hasta 2026, tomando como referencia a los
+            ganadores y nominados en la pagina oficial The Game Awards donde
+            entregan el goty del juego mas popular elegido por la comunidad
+            gaming.
+          </p>
+        </div>
+      </div>
+      <p class="derechos">
         Todos los derechos reservados &copy; Anthony Obando Pilco y Pedro
         Enrique Villon
       </p>
-      <p>
+      <p class="derechos aviso">
         Los nombres, logotipos, imágenes y tráilers de los videojuegos
         pertenecen a sus respectivos desarrolladores y editores (Rockstar Games,
         Nintendo, Sony, Capcom, etc.). Sitio con fines educativos y sin fines de
@@ -406,5 +427,6 @@
       </p>
     </footer>
     <script src="js/inicio.js"></script>
+    <script src="js/tema.js"></script>
   </body>
 </html>
