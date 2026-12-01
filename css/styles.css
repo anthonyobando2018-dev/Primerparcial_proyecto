@@ -425,6 +425,8 @@ p {
     border: 1px solid var(--linea);
     border-radius: 1.4rem;
     transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    display: flex;
+    flex-direction: column;
 }
 .criterio:hover { 
     transform: translateY(-6px); 
@@ -433,13 +435,11 @@ p {
 }
 .criterio h3 { 
     text-align: left; 
-    padding-right: 6rem; }
+    padding-right: 0; }
 .criterio p { margin: 0; color: var(--texto-suave); 
 }
 .criterio-icono {
-    position: absolute;
-    top: 2rem;
-    right: 2rem;
+    
     width: 5.2rem;
     height: 5.2rem;
     display: grid;
@@ -448,6 +448,8 @@ p {
     border: 1px solid var(--acento);
     border-radius: 50%;
     transition: background 0.25s, color 0.25s, transform 0.4s;
+    align-self: center;
+    margin-bottom: 1.4rem;
 }
 .criterio-icono svg { 
     width: 2.6rem;
@@ -465,7 +467,14 @@ p {
     margin-top: 4rem;
     padding: clamp(2.4rem, 5vw, 4rem);
     color: var(--texto);
-    background: var(--superficie);
+    background:
+        linear-gradient(
+            90deg,
+            rgb(7 7 7 / 92%) 0%,
+            rgb(7 7 7 / 70%) 50%,
+            rgb(7 7 7 / 45%) 100%
+        ),
+        url("../images/fondos/ghost.webp") center / cover no-repeat;
     border: 1px solid var(--acento);
     border-radius: calc(1.4rem + 0.6rem);
 }
